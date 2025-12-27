@@ -1,0 +1,64 @@
+/* Whole page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    
+    /* Patterned background */
+    background-color: #f7f0f0;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Music player box */
+.player {
+    background: rgb(145, 138, 145);
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 80px 20px rgba(0,0,0,0.2);
+}
+
+/* Album art */
+.album {
+    height: 150px;
+    background: #e0d8d8;
+    margin: 15px 0;
+    border-radius: 10px;
+    line-height: 150px;
+    font-weight: bold;
+}
+
+/* Song details */
+.song {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.artist {
+    color: rgb(19, 18, 18);
+    margin-bottom: 15px;
+}
+
+/* Controls */
+.controls button {
+    font-size: 18px;
+    padding: 10px 15px;
+    margin: 5px;
+    border: solid;
+    border-radius: 50%;
+    cursor: pointer;
+    background: #656262;
+}
+
+/* Hover effect (interactive feel) */
+.controls button:hover {
+    background: #302b2b;
+    color: rgb(234, 230, 230);
+}
+
